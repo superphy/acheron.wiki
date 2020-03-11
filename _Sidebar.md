@@ -1,4 +1,4 @@
-## sidebar
+## acheron
 [Home](https://github.com/superphy/acheron/wiki)
 
 [Getting Started](https://github.com/superphy/acheron/wiki/Getting-Started)
