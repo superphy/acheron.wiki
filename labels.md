@@ -1,7 +1,8 @@
 # `acheron build label`
 
-usage: acheron build label [-h] [-m {MIC}] -n NAME --columns COLUMNS --key KEY
-                           -p PATH
+usage: acheron build label [-h] [--dry_run] [-c CORES] [-o OUT] -d DATASET
+                           [-m {MIC}] -n NAME --columns COLUMNS --key KEY -p
+                           PATH
 
 labels can be created by declaring a column in a table (csv, excel, or pandas dataframe) or by using a prebuilt module. Current modules include {MIC}. For an example of what this table should look like, go to the bottom of this wiki page.
 
@@ -20,9 +21,9 @@ Which columns in the sheet to include. This can be a comma separated list on the
 ## --key
 Which columns contains the names of the sequences, THIS MUST MATCH THE WGS FILENAME without the extension. If your files are [seq_1.fasta, seq_2.fasta], then you need a column whose elements are seq_1 and seq_2
 
-Example (using module): `acheron build label --module MIC --name my_mics_1 --columns AMP_MIC,CIP_MIC --key names -p data/my_dataset_1/labels/all_metadata.csv`
+Example (using module): `acheron build label --module MIC --name my_mics_1 --columns AMP_MIC,CIP_MIC --key names -p data/my_dataset_1/labels/all_metadata.csv -d my_dataset_1`
 
-Example: `acheron build label --name my_SIRs --columns data/dataset/sirs_list.npy --key names -p data/my_dataset_1/labels/all_metadata.csv`
+Example: `acheron build label --name my_SIRs --columns data/dataset/sirs_list.npy --key names -p data/my_dataset_1/labels/all_metadata.csv -d my_dataset_1`
 
 
 ## example table, can be placed anywhere but in this example, put in data/my_dataset_1/labels/all_metadata.csv
