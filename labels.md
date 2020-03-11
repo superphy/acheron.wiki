@@ -3,7 +3,7 @@
 usage: acheron build label [-h] [-m {MIC}] -n NAME --columns COLUMNS --key KEY
                            -p PATH
 
-labels can be created by declaring a column in a table (csv, excel, or pandas dataframe) or by using a prebuild module. Current modules include {MIC}. For an example of what this table should look like, go to the bottom of this wiki page.
+labels can be created by declaring a column in a table (csv, excel, or pandas dataframe) or by using a prebuilt module. Current modules include {MIC}. For an example of what this table should look like, go to the bottom of this wiki page.
 
 ## -m, --module
 This is for using acheron supplied modules. Will apply some sort of filtering technique
