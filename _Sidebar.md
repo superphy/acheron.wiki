@@ -1,5 +1,8 @@
 [Home](https://github.com/superphy/acheron/wiki)
-[Getting Started](https://github.com/superphy/acheron/wiki/getting_started)
+
+[Getting Started](https://github.com/superphy/acheron/wiki/Getting-Started)
+
 ## Commands
 [features](https://github.com/superphy/acheron/wiki/features)
+
 [labels](https://github.com/superphy/acheron/wiki/labels)
