@@ -1,1 +1,32 @@
-labels
+# `acheron build label`
+
+usage: acheron build label [-h] [-m {MIC}] -n NAME --columns COLUMNS --key KEY
+                           -p PATH
+
+labels can be created by declaring a column in a table (csv, excel, or pandas dataframe) or by using a prebuild module. Current modules include {MIC}. For an example of what this table should look like, go to the bottom of this wiki page.
+
+## -m, --module
+This is for using acheron supplied modules. Will apply some sort of filtering technique
+
+### MIC module
+This module bins MICs into appropriate classes, this keeps the model predicting on a set of discrete values instead of making the model think `16 mg/L` and `== 16 mg/L` are different classes.
+
+## -n, --name
+what you want to refer to these labels as, when you build a model later, you will need to pass this name in
+
+## --columns
+Which columns in the sheet to include. This can be a comma separated list on the command line like AMP_MIC,CIP_MIC or a path to a numpy array of names like data/mic_list.npy
+
+## --key
+Which columns contains the names of the sequences, THIS MUST MATCH THE WGS FILENAME without the extension. If your files are [seq_1.fasta, seq_2.fasta], then you need a column whose elements are seq_1 and seq_2
+
+Example (using module): `acheron build label --module MIC --name my_mics_1 --columns AMP_MIC,CIP_MIC --key names -p data/my_dataset_1/labels/all_metadata.csv`
+Example: 'acheron build label --name my_SIRs --columns data/dataset/sirs_list.npy --key names -p data/my_dataset_1/labels/all_metadata.csv`
+
+
+## example table, can be placed anywhere but in this example, put in data/my_dataset_1/labels/all_metadata.csv
+| names  | AMP_MIC | CIP_MIC | AMP_SIR | CIP_SIR |
+|--------|---------|---------|---------|---------|
+| seq_1  | >= 32   | 16      | S       | S       |
+|  seq_2 | 32      | 16      | R       | S       |
+| seq_3  | <=1     | 1       | R       | I       |
