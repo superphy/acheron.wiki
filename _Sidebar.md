@@ -1,8 +1,9 @@
+## sidebar
 [Home](https://github.com/superphy/acheron/wiki)
 
 [Getting Started](https://github.com/superphy/acheron/wiki/Getting-Started)
 
-## Commands
+### Commands
 [features](https://github.com/superphy/acheron/wiki/features)
 
 [labels](https://github.com/superphy/acheron/wiki/labels)
