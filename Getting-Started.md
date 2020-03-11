@@ -15,7 +15,7 @@ We can now activate this conda environment by running `source activate acheron`
 
 You will need to be in this environment when using acheron
 
-## installing acheron
+## Installing acheron
 You can install acheron by running `pip install -e .` while in the conda environment
 
 To verify everything is working, you can run `pytest tests/`
