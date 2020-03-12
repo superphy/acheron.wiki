@@ -7,7 +7,7 @@ usage: acheron build label [-h] [--dry_run] [-c CORES] [-o OUT] -d DATASET
 labels can be created by declaring a column in a table (csv, excel, or pandas dataframe) or by using a prebuilt module. Current modules include {MIC}. For an example of what this table should look like, go to the bottom of this wiki page.
 
 ## -m, --module
-This is for using acheron supplied modules. Will apply some sort of filtering technique
+This is for using acheron supplied modules. Will apply some sort of filtering technique. If you are using custom labels and are not using a module, consider cleaning your labels and binning them into nearby groups. For example, if you have continuous numbers between 1-10, consider rounding to the nearest whole number.
 
 ### MIC module
 This module bins MICs into appropriate classes, this keeps the model predicting on a set of discrete values instead of making the model think `16 mg/L` and `== 16 mg/L` are different classes.
