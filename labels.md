@@ -12,6 +12,10 @@ This is for using acheron supplied modules. Will apply some sort of filtering te
 ### MIC module
 This module bins MICs into appropriate classes, this keeps the model predicting on a set of discrete values instead of making the model think `16 mg/L` and `== 16 mg/L` are different classes.
 
+Currently support antimicrobials and their 3 letter codes are: {AMP: Ampicillin, AMC: Amoxicillin & Clavulanic acid, FOX: Cefoxitin, CRO: Ceftriaxone, TIO: Ceftiofur, GEN: Gentamicin, FIS: Sulfisoxazole, SXT: Trimethoprim & Sulfamethoxazole, AZML Azithromycin, CHL: Chloroamphenicol, CIP: Ciprofloxacin, NAL: Nalidixic Acid, TET: Tetracycline}
+
+If you are using antimicrobials not listed above, you need to add their class ranges into data/label_modules/mic/class_ranges.yaml
+
 ## -n, --name
 what you want to refer to these labels as, when you build a model later, you will need to pass this name in
 
