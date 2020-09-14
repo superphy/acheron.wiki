@@ -20,7 +20,7 @@ PATRIC AMR data last pulled on Tue Aug 18 11:46:16 2020
 
 NCBI AMR data last pulled on Wed Aug 19 21:52:51 2020
 
-If for example the NCBI database has been update but the PATRIC database hasn't, and you would like to merge the local copy of the PATRIC AMR data with a new copy of the NCBI amr data, you can pass use_local, for example:
+If for example the NCBI database has been updated but the PATRIC database hasn't, and you would like to merge the local copy of the PATRIC AMR data with a new copy of the NCBI AMR data, you can pass use_local, for example:
 
 `acheron download antibiogram -db NCBI -db PATRIC --use_local PATRIC --pathogen Salmonella --email "rylanj.steinkey@gmail.com" --path "data/PATRIC_and_NCBI_merged_abx.csv"`
 
