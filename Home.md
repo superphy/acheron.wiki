@@ -4,4 +4,14 @@ acheron is a command line tool for analysis of whole genome sequence (WGS) data 
 
 Get going now by visiting [Getting Started](https://github.com/superphy/acheron/wiki/Getting-Started)
 
-To start building machine learning models, first create feature matrices and labels (for supervised machine learning only). For information on how to do this, please see the wiki pages on [features](https://github.com/superphy/acheron/wiki/features) and [labels](https://github.com/superphy/acheron/wiki/labels). When you are ready to start modelling, see the page on [models](https://github.com/superphy/acheron/wiki/models).
+An example workflow and pages to explain each, is as follows:
+
+1. Download antimicrobial resistance (AMR) data [download](https://github.com/superphy/acheron/wiki/download)
+2. Download matching whole-genome sequence data [download](https://github.com/superphy/acheron/wiki/download)
+3. Turn AMR data into machine-learning ready labels [labels](https://github.com/superphy/acheron/wiki/labels)
+4. Turn sequences into machine-learning ready features [features](https://github.com/superphy/acheron/wiki/features)
+5. Train machine-learning models [models](https://github.com/superphy/acheron/wiki/models)
+COMING SOON. Use your models to make predictions on new data [predict](https://github.com/superphy/acheron/wiki/predict)
+COMING SOON. Annotate your genomes and look at what regions your ML models are finding the most important. [annotate](https://github.com/superphy/acheron/wiki/annotate)
+COMING SOON. Compare what your ML models are looking at
+COMING SOON. Build graphs to display your results.
