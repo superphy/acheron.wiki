@@ -1,3 +1,5 @@
+### Tutorials, including command by command guides with explanations, can be found in acheron/tutorials
+
 ## Cloning acheron
 We first need to download acheron, if you haven't done so yet, you can do this by running `git clone https://github.com/superphy/acheron.git`
 
