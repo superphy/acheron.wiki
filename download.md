@@ -4,7 +4,9 @@ Antibiogram downloader:
 
 Example:
 
-`acheron download antibiogram -db NCBI -db PATRIC --pathogen Salmonella --email "rylanj.steinkey@gmail.com" --path "data/PATRIC_and_NCBI_merged_abx.csv"`
+```
+acheron download antibiogram -db NCBI -db PATRIC --pathogen Salmonella --email "rylanj.steinkey@gmail.com" --path "data/PATRIC_and_NCBI_merged_abx.csv"
+```
 
 The above command will download the most recent Salmonella antibiogram data from the NCBI and PATRIC databases and return an appropriately merged DataFrame. 
 
