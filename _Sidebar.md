@@ -4,6 +4,8 @@
 [Getting Started](https://github.com/superphy/acheron/wiki/Getting-Started)
 
 ### Commands
+[download](https://github.com/superphy/acheron/wiki/download)
+
 [features](https://github.com/superphy/acheron/wiki/features)
 
 [labels](https://github.com/superphy/acheron/wiki/labels)
