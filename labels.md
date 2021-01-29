@@ -17,7 +17,7 @@ Currently support antimicrobials and their 3 letter codes are: {AMP: Ampicillin,
 If you are using antimicrobials not listed above, you need to add their class ranges into data/label_modules/mic/class_ranges.yaml
 
 ## -n, --name
-what you want to refer to these labels as, when you build a model later, you will need to pass this name in
+What you want to refer to these labels as, when you build a model later, you will need to pass this name in. If you are predicting MIC or SIR values, including these 3 letters in the name of your label will add major and very major error rates based on CLSI breakpoints to the generated summaries.
 
 ## --columns
 Which columns in the sheet to include. This can be a comma separated list on the command line like AMP_MIC,CIP_MIC or a path to a numpy array of names like data/mic_list.npy
