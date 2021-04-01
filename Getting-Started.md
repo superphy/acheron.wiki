@@ -13,7 +13,7 @@ First, [Download anaconda or miniconda (python 3.7)](https://conda.io/miniconda.
 
 Install the conda dependencies by running `conda env create -f data/envi.yaml`
 
-The name of the conda environment can be found in the first line of data/envi.yamlm currently it is ach.0.5
+The name of the conda environment can be found in the first line of data/envi.yaml , currently it is ach.0.5
 
 We can now activate this conda environment by running `source activate ach.0.5`
 
