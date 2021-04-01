@@ -13,7 +13,8 @@ First, [Download anaconda or miniconda (python 3.7)](https://conda.io/miniconda.
 
 Install the conda dependencies by running `conda env create -f data/envi.yaml`
 
-We can now activate this conda environment by running `source activate acheron`
+The name of the conda environment can be found in the first line of data/envi.yamlm currently it is ach.0.5
+We can now activate this conda environment by running `source activate ach.0.5`
 
 You will need to be in this environment when using acheron
 
