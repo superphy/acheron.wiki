@@ -17,27 +17,27 @@ These are examples of building a model on publically available data and then usi
 ### Desktop Computer
 ### `acheron build model -x salm_amr -y grdi -l AMR_MIC -f 1000 -m XGB -c 8 -a AMP -t 11mer`
 
-##[-c CORES]
+## [-c CORES]
 How many cores you want the model to run on. Unlike feature building, increasing the core count does NOT increase RAM usage. This will default to 1 less thread than your system has.
 
-##[--cluster CLUSTER] 
+## [--cluster CLUSTER] 
 As mentioned, there is support for slurm, so that you don't need to declare CPU and RAM usage, this will be automated based on the estimated use of the job you have run. This has only been tested on PHAC's cluster, and may not work on other clusters. If this is the case, just wrap acheron normally.
 
 
 ## -x TRAIN 
 What dataset to train your model on. If only train is based (and not test or validate), then the training set will be split according to the cross-validation fold (default is 5 fold-cv). This means that if just pass -x (train), the dataset is split into 5 folds, 4 for training and 1 for testing. This is repeated 5 times so that each fold gets a chance at being the testing fold. If you have hyperparameter optimizations turned on, train will be split into 5 folds; 3 for training, 1 for hyperparameter validation, and 1 for testing (unless validation or testing sets have been defined).
 
-##[-y TEST]
+## [-y TEST]
 This is optional. If test is not declared, a testing set will be split from the training set. If declared, the model will be trained on -x, and then tested using -y. There will be no cross-validation.
 
 If you declare the same dataset for testing and training, acheron will ignore you and split the testing set off the training data.
 
-##[-v VALIDATION]
+## [-v VALIDATION]
 This is optional. If hyperparameter optimizations are turned on, but no validation set is passed, acheron will split a validation set off from the training data before the model is trained.
 
 Acheron will not allow you to run a model where the testing and validation sets are the same. If you pass the same dataset for training and validation, acheron will ignore you and split off a validation set from the training data prior to model training.
 
-###Examples:
+### Examples:
 
 `-x dataset1` will split dataset1 into 5 folds, training on 4 folds, testing using the fifth (repeated 5x).
 
@@ -50,14 +50,14 @@ Acheron will not allow you to run a model where the testing and validation sets 
 
 `-p -x dataset1 -y dataset2 -v dataset3 -p` will train multiple models on dataset1. These models will be validated using dataset2 to see which settings are the best, then the accuracy of the model with the best settings will be determined using dataset3.
 
-###[-f NUM_FEATURES]
+### [-f NUM_FEATURES]
 How many features to train the model on. If using k-mers, passing -f 1000 will train the model on the most important 1000 k-mers according to variance determined by ANOVA F-value. (features that don't vary between classes are essentially useless. If a k-mer is seen 10 times in class1, and 10 times in class 2, then we don't care about it. Conversely, if a k-mer is seen a lot in class1, but never in class2, that's very important in predicting classes).
 
 ### -l LABEL
 What labels to use, this needs to be an acheron built label, see the label wiki page for how to make these.
 
 
-###[-m MODEL] 
+### [-m MODEL] 
 Which model to use, you need to use the 3 or 4 letter code defined below:
 
 XGB: [XGBoost](https://xgboost.readthedocs.io/en/latest/python/index.html)
@@ -110,10 +110,10 @@ What the model is trained to predict. It needs to be a column as defined when cr
 What type of features to use, -t 11mer will train the model using 11mers, -t 31mer will train using 31mers, -t genes will use genes. Remember, these need to be created using acherons feature builder.
 
 
-##[--trial TRIAL] 
+## [--trial TRIAL] 
 How many trials you want. If you want the average over 10 runs, pass `--trial 10`
 Acheron will always build UPTO the defined number of trials, NOT IN ADDITION. So if you run `--trial 5` and build an average over 5, if you then run `--trial 10`, acheron will only run the remaining 5, not 10 new ones. So if you first ran 5 trials, and then wanted to run 10 more, you would need to pass `--trial 15`.
 
 
-##[--cv CV]
+## [--cv CV]
 How many folds you want in cross-validation, defaults to 5. This means the data is split into 5 even-ish folds of 20% of the data. These splits are random stratified, each trial will have different data in each fold. Splitting into CV folds is always the first thing to happen, once testing sets have been set aside, then things like feature selection and training will commence.
