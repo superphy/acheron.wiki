@@ -13,7 +13,15 @@ For kmers of length 11 or shorter, all possible strings of length k are computed
 For kmers of length 13 or larger, acheron will scan for which kmers are seen, and use this list. This takes more time and can be incredibly memory expensive. This process will distribute tasks taking more then 1TB of ram over multiple nodes using the slurm workload manager for supercomputing cluster users.
 Please avoid kmers of odd numbers, as some programs will not allow them as they can cause palindromic self loops.
 
-Example: `acheron build feature -t kmer -k 11 -d dataset_name_1`
+11-mer Example: `acheron build feature -c 16 -t kmer -k 11 -d dataset_name_1`
+31-mer Example: `acheron build feature -c 8 -t kmer -k 31 -d dataset_name_1`
+
+There is also support for slurm (supercomputing cluster), but it has only been tested on the Public Health Agency of Canada's cluster.
+
+11-mer Example: `acheron build feature -c 144 -t kmer -k 11 -d dataset_name_1 --cluster slurm`
+31-mer Example: `acheron build feature -c 16 -t kmer -k 31 -d dataset_name_1 --cluster slurm`
+
+Using more cores will mean more is happening at the same time, therefore using more RAM. If you get 'out of RAM' errors, just lower the -c (number of cores) variable.
 
 ### genes
 This uses all genes, based on presence/absence
