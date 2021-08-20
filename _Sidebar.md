@@ -11,3 +11,5 @@
 [labels](https://github.com/superphy/acheron/wiki/labels)
 
 [models](https://github.com/superphy/acheron/wiki/models)
+
+[predict](https://github.com/superphy/acheron/wiki/predict)
