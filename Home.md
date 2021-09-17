@@ -17,4 +17,4 @@ COMING SOON:
 
 7. Annotate your genomes to see which genes are present and where. [annotate](https://github.com/superphy/acheron/wiki/annotate)
 8. Identify regions of the genome your ML models have determined to be important using your annotations. [identify](https://github.com/superphy/acheron/wiki/identify)
-9. Build graphs and tables to display your results. [identify](https://github.com/superphy/acheron/wiki/identify)
+9. Build graphs and tables to display your results. [summary](https://github.com/superphy/acheron/wiki/summary)
