@@ -44,7 +44,7 @@ Example `acheron build feature -t omnilog -d dataset_name_1`
 
 ## Prefiltering
 
-Prefiltering is a process where k-mers are filtered as they are read, prior to being placed into a matrix, to save on storage/RAM. For example, a 31-mer matrix of 6328 sequences uses 486 GiB, this could be way too much to handle, depending on the next step in the pipeline.
+Prefiltering is a process where k-mers are filtered as they are read, prior to being placed into a matrix, to save on RAM. For example, a 31-mer matrix of 6328 sequences uses 486 GiB, this could be way too much to handle, depending on the next step in the pipeline.
 
 Prefiltering will take a peek at the labels and determine which features have low variance and will therefore be useless to the model when the time for training comes. This will filter the matrix from 72,504,712 features down to 10 million.
 
