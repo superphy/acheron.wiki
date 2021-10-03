@@ -50,4 +50,4 @@ Prefiltering will take a peek at the labels and determine which features have lo
 
 This has the advantage of using ~14% of the RAM but the disadvantage of needing to store a copy of the matrix according to each attribute. In other words, instead of a single 486 GiB, you get 15x 67 GiB matrices. 
 
-Summary: Prefiltering uses 2x disk space, but 7x less RAM.
+Summary: Prefiltering uses 2x more disk space, but 7x less RAM.
